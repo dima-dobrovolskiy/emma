@@ -1,16 +1,16 @@
 {
  "kaspiCode": "115956460",
  "kaspiModelName": "Слинг Nesty 3+ Тенгри",
- "ratingCount": 332,
- "commentCount": 311,
- "pictureCount": 272,
+ "ratingCount": 333,
+ "commentCount": 312,
+ "pictureCount": 273,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 15,
-  "5": 317
+  "5": 318
  },
  "reviews": [
   {
@@ -258,6 +258,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "3d5d591e30102914",
+   "kaspiCode": "115956460",
+   "author": "Адель",
+   "date": "2026-11-29",
+   "rating": 5,
+   "text": "Очень понравился слинг, ребенку 1 месяц ношу горизонтально, очень удобно, малыш спит спокойно, а я делаю свои дела.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1166397428-115956460/4a901eda-b925-4081-b26f-9cdfaedd12fb.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1166397428-115956460/4a901eda-b925-4081-b26f-9cdfaedd12fb.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1166397428-115956460/4a901eda-b925-4081-b26f-9cdfaedd12fb.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "cae9ebfca1478d94",

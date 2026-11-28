@@ -1,18 +1,56 @@
 {
  "kaspiCode": "104765674",
  "kaspiModelName": "+Слинг Nesty 1+1 набор к лету",
- "ratingCount": 71,
- "commentCount": 66,
- "pictureCount": 56,
+ "ratingCount": 72,
+ "commentCount": 67,
+ "pictureCount": 57,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 1,
   "4": 2,
-  "5": 68
+  "5": 69
  },
  "reviews": [
+  {
+   "id": "c6ca9bc14c4026ab",
+   "kaspiCode": "104765674",
+   "author": "Жайнат",
+   "date": "2026-11-28",
+   "rating": 5,
+   "text": "Классные штучки. Очень удобные, правда первые 1,5 суток дочь не хотела, потом как привыкла, теперь только так тусим дома в эргорюкзаке. Материал приятный и пошив качественный. Один минус, что чехол выглядит очень тонким и дешевым. Отдельно хочется отметить оперативность и клиентоориентированность магазина.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/7d95fbdf-d339-4944-ae96-4ae81fb34bc8.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/7d95fbdf-d339-4944-ae96-4ae81fb34bc8.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/7d95fbdf-d339-4944-ae96-4ae81fb34bc8.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/e0064eff-fc23-41ff-ad57-cfe4c41a30bf.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/e0064eff-fc23-41ff-ad57-cfe4c41a30bf.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/e0064eff-fc23-41ff-ad57-cfe4c41a30bf.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/fc929d14-907b-4572-8dbe-8da348c6572d.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/fc929d14-907b-4572-8dbe-8da348c6572d.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/fc929d14-907b-4572-8dbe-8da348c6572d.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/a2274671-5511-4f57-ba01-304cea7871d6.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/a2274671-5511-4f57-ba01-304cea7871d6.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/a2274671-5511-4f57-ba01-304cea7871d6.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/cebc8a86-3d80-48d6-9617-d3fb628f4ddc.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/cebc8a86-3d80-48d6-9617-d3fb628f4ddc.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1162749436-104765674/cebc8a86-3d80-48d6-9617-d3fb628f4ddc.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "6521e48fa4469360",
    "kaspiCode": "104765674",

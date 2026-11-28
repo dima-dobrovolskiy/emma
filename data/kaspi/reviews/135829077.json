@@ -1,16 +1,16 @@
 {
  "kaspiCode": "135829077",
  "kaspiModelName": "Слинг 0+ с рождения Дарк",
- "ratingCount": 125,
- "commentCount": 107,
- "pictureCount": 85,
+ "ratingCount": 127,
+ "commentCount": 109,
+ "pictureCount": 86,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 3,
-  "5": 122
+  "5": 124
  },
  "reviews": [
   {
@@ -156,6 +156,36 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "e834caa6d24cd52f",
+   "kaspiCode": "135829077",
+   "author": "Салтанат",
+   "date": "2026-11-29",
+   "rating": 5,
+   "text": "Эргорюкзак просто супер. Он спас меня в первые месяцы жизни малыша. Качество отличное, дышащая ткань, удобен в использовании. Все супер!",
+   "plus": "",
+   "minus": "",
+   "photos": [],
+   "helpfulCount": 0
+  },
+  {
+   "id": "4c51801c8053f0c3",
+   "kaspiCode": "135829077",
+   "author": "Айбат",
+   "date": "2026-11-28",
+   "rating": 5,
+   "text": "Очень удобно.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1157713747-135829077/8e0b6b0c-f0fb-44ad-bdc0-ea172ee006e8.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1157713747-135829077/8e0b6b0c-f0fb-44ad-bdc0-ea172ee006e8.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1157713747-135829077/8e0b6b0c-f0fb-44ad-bdc0-ea172ee006e8.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "233ae5daf8e80beb",
