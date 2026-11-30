@@ -1,16 +1,16 @@
 {
  "kaspiCode": "106132340",
  "kaspiModelName": "Слинг 4+ Classic Серебро Звезды",
- "ratingCount": 123,
- "commentCount": 105,
- "pictureCount": 67,
+ "ratingCount": 124,
+ "commentCount": 106,
+ "pictureCount": 68,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 1,
   "2": 0,
   "3": 2,
   "4": 4,
-  "5": 116
+  "5": 117
  },
  "reviews": [
   {
@@ -684,6 +684,34 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "3b9590726ea181c8",
+   "kaspiCode": "106132340",
+   "author": "Алена",
+   "date": "2026-11-30",
+   "rating": 5,
+   "text": "Очень удобный, действительно прям идеально подходит. Сделан из хлопка, мягкий, удобен будет в стирке. Хорошо, что есть по бокам накладки, которые можно снимать отдельно и стирать, моему сыну исполнилось 3 месяца, текут слюни и все тащит в рот. Есть поддержка головы, мы плохо держим голову еще. Долго пока сидеть не может он с непривычки, но со временем думаю привыкнет. Спасибо огромное вам.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/a19c939d-b10a-4a05-8a35-b93a49114ab0.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/a19c939d-b10a-4a05-8a35-b93a49114ab0.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/a19c939d-b10a-4a05-8a35-b93a49114ab0.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/9019b109-6e21-4586-86d7-94a7e107df25.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/9019b109-6e21-4586-86d7-94a7e107df25.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/9019b109-6e21-4586-86d7-94a7e107df25.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/d16498d1-030c-4434-ae6d-019af9153b02.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/d16498d1-030c-4434-ae6d-019af9153b02.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1164807341-106132340/d16498d1-030c-4434-ae6d-019af9153b02.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "9291f2a2e0c2813b",
