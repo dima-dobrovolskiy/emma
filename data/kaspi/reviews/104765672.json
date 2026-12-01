@@ -1,16 +1,16 @@
 {
  "kaspiCode": "104765672",
  "kaspiModelName": "Слинг 4+ Classic Бисквит",
- "ratingCount": 22,
- "commentCount": 21,
- "pictureCount": 8,
+ "ratingCount": 23,
+ "commentCount": 22,
+ "pictureCount": 9,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 22
+  "5": 23
  },
  "reviews": [
   {
@@ -150,6 +150,29 @@
     }
    ],
    "helpfulCount": 1
+  },
+  {
+   "id": "f44eaed4fcd58c04",
+   "kaspiCode": "104765672",
+   "author": "Асель",
+   "date": "2026-12-01",
+   "rating": 5,
+   "text": "Хороший эргорюкзак, малышке вроде понравилось, но дольше 10 минут пока не сидит, будем привыкать. Качество отличное, спасибо.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1165718648-104765672/5112a096-1def-4d4c-ad8a-02c2c22019fe.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1165718648-104765672/5112a096-1def-4d4c-ad8a-02c2c22019fe.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1165718648-104765672/5112a096-1def-4d4c-ad8a-02c2c22019fe.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1165718648-104765672/8b3c1efe-65f3-4aa2-ad1e-b547923e5502.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1165718648-104765672/8b3c1efe-65f3-4aa2-ad1e-b547923e5502.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1165718648-104765672/8b3c1efe-65f3-4aa2-ad1e-b547923e5502.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "a28350927a94fcde",
