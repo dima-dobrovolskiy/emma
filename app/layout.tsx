@@ -3,6 +3,7 @@ import { Golos_Text, Spectral } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
+import { CookieNotice } from '@/components/layout/CookieNotice';
 import { Analytics } from '@/components/analytics/Analytics';
 import { JsonLd } from '@/components/ui/JsonLd';
 import { Motion, PageTransition } from '@/components/ui/Motion';
@@ -84,6 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           ]}
         />
         <Motion />
+        <CookieNotice />
         <Analytics />
       </body>
     </html>
