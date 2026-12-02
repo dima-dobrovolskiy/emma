@@ -1,8 +1,8 @@
 {
  "kaspiCode": "106533064",
  "kaspiModelName": "Слинг 2+ Tiddly Черный",
- "ratingCount": 189,
- "commentCount": 146,
+ "ratingCount": 190,
+ "commentCount": 147,
  "pictureCount": 83,
  "ratingAvg": 4.9,
  "distribution": {
@@ -10,7 +10,7 @@
   "2": 0,
   "3": 1,
   "4": 6,
-  "5": 179
+  "5": 180
  },
  "reviews": [
   {
@@ -847,6 +847,18 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "5c9a9fa186582ec8",
+   "kaspiCode": "106533064",
+   "author": "Маржан",
+   "date": "2026-12-02",
+   "rating": 5,
+   "text": "Качество.",
+   "plus": "",
+   "minus": "",
+   "photos": [],
+   "helpfulCount": 0
   },
   {
    "id": "ae455d480699243b",
