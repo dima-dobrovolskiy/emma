@@ -52,6 +52,19 @@ export function ModelView({ modelSlug, modelName, lineLabel, variants, defaultSl
   const buyRef = useRef<HTMLDivElement>(null);
   const v = useMemo(() => variants.find((x) => x.designSlug === slug) ?? variants[0]!, [slug, variants]);
 
+  // Трекер Gato: код и цена показанной расцветки на body, чтобы визит привязался к товару.
+  useEffect(() => {
+    document.body.dataset.productId = v.kaspiCode;
+    document.body.dataset.price = String(v.price);
+  }, [v.kaspiCode, v.price]);
+  useEffect(
+    () => () => {
+      delete document.body.dataset.productId;
+      delete document.body.dataset.price;
+    },
+    [],
+  );
+
   useEffect(() => {
     const el = buyRef.current;
     if (!el || typeof IntersectionObserver === 'undefined') return;
@@ -193,6 +206,9 @@ function BuyLink({ v, onClick, className = '', tabIndex }: { v: ViewVariant; onC
       tabIndex={tabIndex}
       className={`btn ${v.inStock ? 'btn-kaspi' : 'btn-secondary'} ${className}`}
       data-kaspi-code={v.kaspiCode}
+      data-track="kaspi"
+      data-product-id={v.kaspiCode}
+      data-price={v.price}
     >
       {v.inStock ? t('buy.button') : t('buy.unavailableButton')}
       <span className="sr-only"> ({t('buy.newTab')})</span>

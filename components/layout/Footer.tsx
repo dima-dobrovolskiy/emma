@@ -48,7 +48,7 @@ export function Footer() {
           <ul>
             {links.map((c) => (
               <li key={c.href}>
-                <a href={c.href} target={c.kind === 'email' ? undefined : '_blank'} rel="noopener" className={linkClass}>
+                <a href={c.href} target={c.kind === 'email' ? undefined : '_blank'} rel="noopener" className={linkClass} data-track={c.kind === 'whatsapp' ? 'whatsapp' : undefined}>
                   <span className="sr-only">{contactLabel[c.kind]}: </span>
                   {c.kind === 'whatsapp' ? `${t('contacts.whatsapp')} ${c.label}` : c.label}
                 </a>

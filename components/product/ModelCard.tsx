@@ -31,7 +31,7 @@ export function ModelCard({
   const age = model.ageRange?.from === 0 ? t('podbor.fromBirth') : model.ageRange?.from ? t('podbor.fromMonths', { count: model.ageRange.from }) : null;
   const facts = [age, maxW !== null ? t('category.weightUpTo', { value: maxW }) : null].filter(Boolean).join(' · ');
   return (
-    <article className="lift group relative flex h-full flex-col">
+    <article className="lift group relative flex h-full flex-col" data-product-id={cheap.kaspiCode}>
       <div className="skeleton relative aspect-[3/4] overflow-hidden rounded-[var(--radius-card)]">
         {img && (
           <img

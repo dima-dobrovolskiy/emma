@@ -77,7 +77,7 @@ function ContactsList() {
       key: c.kind,
       name: label[c.kind],
       value: (
-        <a href={c.href} target={c.kind === 'phone' || c.kind === 'email' ? undefined : '_blank'} rel="noopener" className="font-semibold text-accent underline underline-offset-4">
+        <a href={c.href} target={c.kind === 'phone' || c.kind === 'email' ? undefined : '_blank'} rel="noopener" className="font-semibold text-accent underline underline-offset-4" data-track={c.kind === 'whatsapp' ? 'whatsapp' : undefined}>
           {c.label}
         </a>
       ),

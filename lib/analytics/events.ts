@@ -30,8 +30,13 @@ export function track<E extends AnalyticsEvent>(name: E['name'], params: E['para
     const ymId = process.env.NEXT_PUBLIC_YM_ID;
     if (ymId) w.ym?.(Number(ymId), 'reachGoal', name, params);
     if (name === 'kaspi_click') {
+      // Когда включён пиксель Gato, InitiateCheckout для него шлёт обработчик в Analytics.tsx (с eventID, склеивается с серверным).
+      // Поэтому свой пиксель трогаем адресно (trackSingle), а при отсутствии своего пикселя - ничего не шлём.
       const p = params as { price: number; kaspiCode: string };
-      w.fbq?.('track', 'InitiateCheckout', { value: p.price, currency: 'KZT', content_ids: [p.kaspiCode] });
+      const own = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+      const data = { value: p.price, currency: 'KZT', content_ids: [p.kaspiCode] };
+      if (!process.env.NEXT_PUBLIC_GATO_PIXEL_ID) w.fbq?.('track', 'InitiateCheckout', data);
+      else if (own) w.fbq?.('trackSingle', own, 'InitiateCheckout', data);
     } else {
       w.fbq?.('trackCustom', name, params);
     }
