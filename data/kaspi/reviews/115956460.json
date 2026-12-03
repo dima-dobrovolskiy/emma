@@ -1,16 +1,16 @@
 {
  "kaspiCode": "115956460",
  "kaspiModelName": "Слинг Nesty 3+ Тенгри",
- "ratingCount": 333,
- "commentCount": 312,
- "pictureCount": 273,
+ "ratingCount": 336,
+ "commentCount": 315,
+ "pictureCount": 276,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 15,
-  "5": 318
+  "5": 321
  },
  "reviews": [
   {
@@ -258,6 +258,70 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "38ae669ba0b08a01",
+   "kaspiCode": "115956460",
+   "author": "Айзада",
+   "date": "2026-12-03",
+   "rating": 5,
+   "text": "Очень удобная вещь.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1170603250-115956460/89c87e97-9d98-4f20-a234-e0bb15bf2528.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1170603250-115956460/89c87e97-9d98-4f20-a234-e0bb15bf2528.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1170603250-115956460/89c87e97-9d98-4f20-a234-e0bb15bf2528.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
+  {
+   "id": "212afe0bd6cf7921",
+   "kaspiCode": "115956460",
+   "author": "Анна",
+   "date": "2026-12-03",
+   "rating": 5,
+   "text": "Хороший материал, красивый дизайн, но в использовании пока сказать не могу, не получается комфортно разместить там ребенка, но думаю, дело времени и практики. Продавец всегда на связи и присылает нужные материалы для правильного использования слинга.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/8fb925b5-588b-475e-b4fd-b905ebb03dfb.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/8fb925b5-588b-475e-b4fd-b905ebb03dfb.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/8fb925b5-588b-475e-b4fd-b905ebb03dfb.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/e66319ba-ece7-4378-b0ea-6143eb175cdf.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/e66319ba-ece7-4378-b0ea-6143eb175cdf.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/e66319ba-ece7-4378-b0ea-6143eb175cdf.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/5cb3f7c8-de48-45ec-882a-ae3919f26ecc.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/5cb3f7c8-de48-45ec-882a-ae3919f26ecc.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1166782603-115956460/5cb3f7c8-de48-45ec-882a-ae3919f26ecc.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
+  {
+   "id": "5ccd8e96a3759a7d",
+   "kaspiCode": "115956460",
+   "author": "Ульяна",
+   "date": "2026-12-03",
+   "rating": 5,
+   "text": "Очень удобная штука, покупала в подарок сестре, ей очень сильно понравилось.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1166596361-115956460/a58916c7-9257-40f5-9241-3e79196bca2c.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1166596361-115956460/a58916c7-9257-40f5-9241-3e79196bca2c.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1166596361-115956460/a58916c7-9257-40f5-9241-3e79196bca2c.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "3d5d591e30102914",

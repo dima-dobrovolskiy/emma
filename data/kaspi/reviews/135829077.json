@@ -1,16 +1,16 @@
 {
  "kaspiCode": "135829077",
  "kaspiModelName": "Слинг 0+ с рождения Дарк",
- "ratingCount": 127,
- "commentCount": 109,
- "pictureCount": 86,
+ "ratingCount": 128,
+ "commentCount": 110,
+ "pictureCount": 87,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 3,
-  "5": 124
+  "5": 125
  },
  "reviews": [
   {
@@ -156,6 +156,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "d8ce2c78d17ecfe0",
+   "kaspiCode": "135829077",
+   "author": "Анар",
+   "date": "2026-12-03",
+   "rating": 5,
+   "text": "Будем еще пробовать, малышка пока сидеть там не хочет.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1169888519-135829077/7b1dd81e-6c0f-444e-8c87-22cb127fb670.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1169888519-135829077/7b1dd81e-6c0f-444e-8c87-22cb127fb670.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1169888519-135829077/7b1dd81e-6c0f-444e-8c87-22cb127fb670.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "e834caa6d24cd52f",
