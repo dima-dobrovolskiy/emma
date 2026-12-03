@@ -374,7 +374,7 @@
    "bonus": 0,
    "creditMonthlyPrice": "4 165 ₸",
    "creditMonths": 6,
-   "inStock": true,
+   "inStock": false,
    "rating": 5,
    "reviewsCount": 202,
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей"
@@ -469,10 +469,10 @@
    "url": "https://kaspi.kz/shop/p/ergorjukzak-slingoemma-sling-tiddly-2-arman-dark-do-18-mul-tikolor-115071158/",
    "price": 27990,
    "priceBeforeDiscount": 27990,
-   "bonus": 2799,
+   "bonus": 839,
    "creditMonthlyPrice": "2 333 ₸",
    "creditMonths": 12,
-   "inStock": false,
+   "inStock": true,
    "rating": 4.9,
    "reviewsCount": 42,
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей"
