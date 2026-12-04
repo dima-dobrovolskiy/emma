@@ -1,16 +1,16 @@
 {
  "kaspiCode": "115956458",
  "kaspiModelName": "Слинг 4+ Classic Бежевый Мокко",
- "ratingCount": 274,
- "commentCount": 247,
- "pictureCount": 181,
+ "ratingCount": 275,
+ "commentCount": 248,
+ "pictureCount": 182,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 1,
   "2": 0,
   "3": 0,
   "4": 14,
-  "5": 259
+  "5": 260
  },
  "reviews": [
   {
@@ -1229,6 +1229,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "0ed2327b435fd96e",
+   "kaspiCode": "115956458",
+   "author": "Ардак",
+   "date": "2026-12-04",
+   "rating": 5,
+   "text": "Тапсырыс уақытында келді, рақмет! Өте ыңғайлы екен, баланың салмағы жеңілдеп қалғандай.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1168588730-115956458/bc9a6f56-faa5-496a-b1ff-32a531bc16f3.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1168588730-115956458/bc9a6f56-faa5-496a-b1ff-32a531bc16f3.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1168588730-115956458/bc9a6f56-faa5-496a-b1ff-32a531bc16f3.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "3faac4693295d4c3",

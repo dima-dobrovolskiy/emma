@@ -1,16 +1,40 @@
 {
  "kaspiCode": "186533662",
  "kaspiModelName": "Tiddly 2+ и Накидка в куртку 1+1 сэкономь к зиме",
- "ratingCount": 0,
- "commentCount": 0,
- "pictureCount": 0,
- "ratingAvg": null,
+ "ratingCount": 1,
+ "commentCount": 1,
+ "pictureCount": 1,
+ "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 0
+  "5": 1
  },
- "reviews": []
+ "reviews": [
+  {
+   "id": "2dbf2957c3275069",
+   "kaspiCode": "186533662",
+   "author": "Райхан",
+   "date": "2026-12-04",
+   "rating": 5,
+   "text": "Эргорюкзак ұнады, сапасы жақсы, балам салғаннан бірден ұйықтап қалды, инструкция видеосы бәрі жіберілген. Далада жүріп үлкен баламды садикке апарып қайттық, удобно.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1157416293-186533662/41084b01-7607-40c1-bbe5-3466be42a5c6.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1157416293-186533662/41084b01-7607-40c1-bbe5-3466be42a5c6.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1157416293-186533662/41084b01-7607-40c1-bbe5-3466be42a5c6.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1157416293-186533662/fd3c2813-a17a-4f44-929f-0a67f48f2ef4.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1157416293-186533662/fd3c2813-a17a-4f44-929f-0a67f48f2ef4.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1157416293-186533662/fd3c2813-a17a-4f44-929f-0a67f48f2ef4.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  }
+ ]
 }
