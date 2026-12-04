@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-04",
+ "syncedAt": "2026-12-05",
  "items": {
   "104765672": {
    "kaspiCode": "104765672",
@@ -6303,9 +6303,9 @@
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей",
    "images": [
     {
-     "small": "https://resources.cdn-kaspi.kz/img/m/p/p65/pd1/232304947.?format=gallery-small",
-     "medium": "https://resources.cdn-kaspi.kz/img/m/p/p65/pd1/232304947.?format=gallery-medium",
-     "large": "https://resources.cdn-kaspi.kz/img/m/p/p65/pd1/232304947.?format=gallery-large"
+     "small": "https://resources.cdn-kaspi.kz/img/m/p/p9b/pf5/235745285.?format=gallery-small",
+     "medium": "https://resources.cdn-kaspi.kz/img/m/p/p9b/pf5/235745285.?format=gallery-medium",
+     "large": "https://resources.cdn-kaspi.kz/img/m/p/p9b/pf5/235745285.?format=gallery-large"
     },
     {
      "small": "https://resources.cdn-kaspi.kz/img/m/p/p41/pbf/92815012.jpg?format=gallery-small",
@@ -7273,7 +7273,7 @@
    ],
    "description": "",
    "createdAt": "2026-10-10T03:22:26.934+00:00",
-   "price": 34900,
+   "price": 34990,
    "priceBeforeDiscount": null
   },
   "179761354": {
@@ -7284,9 +7284,9 @@
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей",
    "images": [
     {
-     "small": "https://resources.cdn-kaspi.kz/img/m/p/p8b/p1e/188372596.jpg?format=gallery-small",
-     "medium": "https://resources.cdn-kaspi.kz/img/m/p/p8b/p1e/188372596.jpg?format=gallery-medium",
-     "large": "https://resources.cdn-kaspi.kz/img/m/p/p8b/p1e/188372596.jpg?format=gallery-large"
+     "small": "https://resources.cdn-kaspi.kz/img/m/p/p9d/pf5/235745559.?format=gallery-small",
+     "medium": "https://resources.cdn-kaspi.kz/img/m/p/p9d/pf5/235745559.?format=gallery-medium",
+     "large": "https://resources.cdn-kaspi.kz/img/m/p/p9d/pf5/235745559.?format=gallery-large"
     }
    ],
    "videoId": null,

@@ -3,7 +3,7 @@
  "kaspiModelName": "Комплект SlingoEmma 436593951 бежевый 38, 62",
  "ratingCount": 1,
  "commentCount": 1,
- "pictureCount": 0,
+ "pictureCount": 1,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
@@ -17,12 +17,28 @@
    "id": "6774a2e89e53aa35",
    "kaspiCode": "179623125",
    "author": "Айнура",
-   "date": "2026-11-30",
+   "date": "2026-12-04",
    "rating": 5,
-   "text": "Өте керемет, сапасы да, матасы да күшті, тігістері де жақсы, қолдануға өте ыңғайлы, қалың екен, бағасына тұрарлықтай.",
+   "text": "Өте керемет, сапасы да, матасы да күшті, тігістері де жақсы, қолдануға өте ыңғайлы, қалың екен, бағасына тұрарлықтай. Качествосы керемет, балаға да матасы жұмсақ әрі қалың, қыста нағыз керемет.",
    "plus": "",
    "minus": "",
-   "photos": [],
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/9450ae4d-3677-4789-a4e6-ff4125769ebf.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/9450ae4d-3677-4789-a4e6-ff4125769ebf.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/9450ae4d-3677-4789-a4e6-ff4125769ebf.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/ebb312c2-baa9-4406-ac84-aafd5eae020c.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/ebb312c2-baa9-4406-ac84-aafd5eae020c.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/ebb312c2-baa9-4406-ac84-aafd5eae020c.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/405403fe-ec8a-4a85-80b5-575c6d088a08.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/405403fe-ec8a-4a85-80b5-575c6d088a08.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1167644024-179623125/405403fe-ec8a-4a85-80b5-575c6d088a08.jpeg?format=review_large"
+    }
+   ],
    "helpfulCount": 0
   }
  ]
