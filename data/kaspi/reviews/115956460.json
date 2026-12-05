@@ -4634,14 +4634,14 @@
    "minus": "",
    "photos": [
     {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/3abe0ca7-1dbc-4d3f-bcfe-63ee72834901.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/3abe0ca7-1dbc-4d3f-bcfe-63ee72834901.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/3abe0ca7-1dbc-4d3f-bcfe-63ee72834901.jpeg?format=review_large"
-    },
-    {
      "small": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/2ecad310-2780-48a5-bcc5-8f47eadb3469.jpeg?format=review_small",
      "medium": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/2ecad310-2780-48a5-bcc5-8f47eadb3469.jpeg?format=review_medium",
      "large": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/2ecad310-2780-48a5-bcc5-8f47eadb3469.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/3abe0ca7-1dbc-4d3f-bcfe-63ee72834901.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/3abe0ca7-1dbc-4d3f-bcfe-63ee72834901.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/946621396-115956460/3abe0ca7-1dbc-4d3f-bcfe-63ee72834901.jpeg?format=review_large"
     }
    ],
    "helpfulCount": 0
@@ -6898,14 +6898,14 @@
      "large": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/fae6b11b-e6f1-49df-a8ec-f02a449d2270.jpeg?format=review_large"
     },
     {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/9f394722-62a0-463c-8751-91b6bb088219.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/9f394722-62a0-463c-8751-91b6bb088219.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/9f394722-62a0-463c-8751-91b6bb088219.jpeg?format=review_large"
-    },
-    {
      "small": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/5e294b97-fadb-414b-aab1-684bf84043ff.jpeg?format=review_small",
      "medium": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/5e294b97-fadb-414b-aab1-684bf84043ff.jpeg?format=review_medium",
      "large": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/5e294b97-fadb-414b-aab1-684bf84043ff.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/9f394722-62a0-463c-8751-91b6bb088219.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/9f394722-62a0-463c-8751-91b6bb088219.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/870486993-115956460/9f394722-62a0-463c-8751-91b6bb088219.jpeg?format=review_large"
     }
    ],
    "helpfulCount": 0
