@@ -1,18 +1,74 @@
 {
  "kaspiCode": "179226468",
  "kaspiModelName": "Пеленальный матрас SlingoEmma 501891707, 75x70 см, белый",
- "ratingCount": 18,
- "commentCount": 17,
- "pictureCount": 13,
+ "ratingCount": 20,
+ "commentCount": 19,
+ "pictureCount": 15,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 18
+  "5": 20
  },
  "reviews": [
+  {
+   "id": "3857a384128dfa71",
+   "kaspiCode": "179226468",
+   "author": "Жанна",
+   "date": "2026-12-06",
+   "rating": 5,
+   "text": "Привезли быстро. Размер отлично подошёл к моему пеленальному комодику. Мягкий и приятный на ощупь. Очень довольна покупкой!",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/6fb244ee-918f-4ef8-a4a3-8fb16fdb56b0.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/6fb244ee-918f-4ef8-a4a3-8fb16fdb56b0.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/6fb244ee-918f-4ef8-a4a3-8fb16fdb56b0.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/f95633f0-46e2-40a0-9457-695c24edd0c9.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/f95633f0-46e2-40a0-9457-695c24edd0c9.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/f95633f0-46e2-40a0-9457-695c24edd0c9.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/7561d291-f201-4d30-8141-1536e3973eb8.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/7561d291-f201-4d30-8141-1536e3973eb8.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/7561d291-f201-4d30-8141-1536e3973eb8.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/194d82ea-6331-4c1f-bf19-ac7ce8125e23.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/194d82ea-6331-4c1f-bf19-ac7ce8125e23.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/194d82ea-6331-4c1f-bf19-ac7ce8125e23.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/c3515d6e-770d-4815-9ae0-ec64646d4449.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/c3515d6e-770d-4815-9ae0-ec64646d4449.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1171470124-179226468/c3515d6e-770d-4815-9ae0-ec64646d4449.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
+  {
+   "id": "56fee49b706784a3",
+   "kaspiCode": "179226468",
+   "author": "Мадина",
+   "date": "2026-12-06",
+   "rating": 5,
+   "text": "Понравился матрасик, мягкий.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1170353477-179226468/7a91da4f-f969-4f68-86ca-8390268deb35.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1170353477-179226468/7a91da4f-f969-4f68-86ca-8390268deb35.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1170353477-179226468/7a91da4f-f969-4f68-86ca-8390268deb35.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "69c1faada4acafd8",
    "kaspiCode": "179226468",

@@ -1,8 +1,8 @@
 {
  "kaspiCode": "179229608",
  "kaspiModelName": "хлопок:сатин",
- "ratingCount": 15,
- "commentCount": 15,
+ "ratingCount": 16,
+ "commentCount": 16,
  "pictureCount": 14,
  "ratingAvg": 5,
  "distribution": {
@@ -10,9 +10,21 @@
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 15
+  "5": 16
  },
  "reviews": [
+  {
+   "id": "8927cf8363366818",
+   "kaspiCode": "179229608",
+   "author": "Айжан",
+   "date": "2026-12-06",
+   "rating": 5,
+   "text": "Хорошие бортики, как раз под нашу кроватку, легко стираются.",
+   "plus": "",
+   "minus": "",
+   "photos": [],
+   "helpfulCount": 0
+  },
   {
    "id": "a54acd27dfab761f",
    "kaspiCode": "179229608",
