@@ -1,16 +1,16 @@
 {
  "kaspiCode": "106916693",
  "kaspiModelName": "Слинг 4+ Classic Черный",
- "ratingCount": 127,
- "commentCount": 98,
- "pictureCount": 42,
+ "ratingCount": 128,
+ "commentCount": 99,
+ "pictureCount": 43,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 1,
   "2": 1,
   "3": 0,
   "4": 8,
-  "5": 117
+  "5": 118
  },
  "reviews": [
   {
@@ -556,6 +556,44 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "cbf6e0b028d8c602",
+   "kaspiCode": "106916693",
+   "author": "Аида",
+   "date": "2026-12-07",
+   "rating": 5,
+   "text": "Очень классный помощник маме. Сегодня впервые воспользовались, очень удобно, две руки свободны, ребенку в первую очередь комфортно, что он просто заснул. Материал плотный и держит ребенка хорошо, все очень качественно. Также большое спасибо продавцу за видеообучение, спасибо, все понравилось.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/7de6679d-9e78-4a7a-ac5f-a3311d1921f2.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/7de6679d-9e78-4a7a-ac5f-a3311d1921f2.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/7de6679d-9e78-4a7a-ac5f-a3311d1921f2.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/d4e51a4a-6d76-4555-a72d-dfff3fe4fae0.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/d4e51a4a-6d76-4555-a72d-dfff3fe4fae0.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/d4e51a4a-6d76-4555-a72d-dfff3fe4fae0.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/27127b69-6d94-4c06-9589-38d4703b8791.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/27127b69-6d94-4c06-9589-38d4703b8791.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/27127b69-6d94-4c06-9589-38d4703b8791.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/fc052892-fe31-442b-902e-04fdfd4c0be3.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/fc052892-fe31-442b-902e-04fdfd4c0be3.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/fc052892-fe31-442b-902e-04fdfd4c0be3.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/da9c4663-1e58-477c-9a87-e8e5c0abd50d.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/da9c4663-1e58-477c-9a87-e8e5c0abd50d.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1169519672-106916693/da9c4663-1e58-477c-9a87-e8e5c0abd50d.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "3b22110238058d3e",

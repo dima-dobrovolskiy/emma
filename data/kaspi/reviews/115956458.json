@@ -3,7 +3,7 @@
  "kaspiModelName": "Слинг 4+ Classic Бежевый Мокко",
  "ratingCount": 275,
  "commentCount": 248,
- "pictureCount": 182,
+ "pictureCount": 181,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 1,
@@ -504,14 +504,14 @@
      "large": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/d481a901-ffbb-4279-aad2-8f6c36ad8f5f.jpeg?format=review_large"
     },
     {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/e16fdbf9-70cf-454b-96b6-1d120799939d.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/e16fdbf9-70cf-454b-96b6-1d120799939d.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/e16fdbf9-70cf-454b-96b6-1d120799939d.jpeg?format=review_large"
-    },
-    {
      "small": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/3de58a01-dd50-48ef-b9e3-39e680bfb813.jpeg?format=review_small",
      "medium": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/3de58a01-dd50-48ef-b9e3-39e680bfb813.jpeg?format=review_medium",
      "large": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/3de58a01-dd50-48ef-b9e3-39e680bfb813.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/e16fdbf9-70cf-454b-96b6-1d120799939d.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/e16fdbf9-70cf-454b-96b6-1d120799939d.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/e16fdbf9-70cf-454b-96b6-1d120799939d.jpeg?format=review_large"
     },
     {
      "small": "https://resources.cdn-kaspi.kz/img/p/r/623070665-115956458/fa0eaa62-920e-43f0-8bcf-6782c3c3cdce.jpeg?format=review_small",
@@ -1600,14 +1600,14 @@
      "large": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/cef44435-c428-4dc5-885e-43b1c32b8b41.jpeg?format=review_large"
     },
     {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/e3a4298e-f3dc-4e70-a737-fbb9d9af1fa2.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/e3a4298e-f3dc-4e70-a737-fbb9d9af1fa2.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/e3a4298e-f3dc-4e70-a737-fbb9d9af1fa2.jpeg?format=review_large"
-    },
-    {
      "small": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/770c779d-d073-4f26-943d-471e6485748f.jpeg?format=review_small",
      "medium": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/770c779d-d073-4f26-943d-471e6485748f.jpeg?format=review_medium",
      "large": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/770c779d-d073-4f26-943d-471e6485748f.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/e3a4298e-f3dc-4e70-a737-fbb9d9af1fa2.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/e3a4298e-f3dc-4e70-a737-fbb9d9af1fa2.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1078625500-115956458/e3a4298e-f3dc-4e70-a737-fbb9d9af1fa2.jpeg?format=review_large"
     }
    ],
    "helpfulCount": 0
@@ -2748,13 +2748,7 @@
    "text": "Качество супер, сама ткань на ощупь очень приятная, но еще не пользовались поэтому про удобство ничего не могу сказать.",
    "plus": "",
    "minus": "",
-   "photos": [
-    {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/925558720-115956458/44d6b412-28e8-4f1f-9686-406c350bdae6.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/925558720-115956458/44d6b412-28e8-4f1f-9686-406c350bdae6.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/925558720-115956458/44d6b412-28e8-4f1f-9686-406c350bdae6.jpeg?format=review_large"
-    }
-   ],
+   "photos": [],
    "helpfulCount": 0
   },
   {

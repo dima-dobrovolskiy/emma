@@ -1,18 +1,41 @@
 {
  "kaspiCode": "179623125",
  "kaspiModelName": "Комплект SlingoEmma 436593951 бежевый 38, 62",
- "ratingCount": 1,
- "commentCount": 1,
- "pictureCount": 1,
+ "ratingCount": 2,
+ "commentCount": 2,
+ "pictureCount": 2,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 1
+  "5": 2
  },
  "reviews": [
+  {
+   "id": "041d7612a24e4fba",
+   "kaspiCode": "179623125",
+   "author": "Роза",
+   "date": "2026-12-07",
+   "rating": 5,
+   "text": "Какая же красота! Дизайн зимнего конверта просто восхитительный! Нежный оттенок, милые ушки на капюшоне и объёмный бантик — всё настолько гармонично и красиво! Идеальный вариант для выписки из роддома и зимних прогулок. Он очень тёплый, комфортный, мягкий. На ощупь приятный. Настоящая сказка для маленькой принцессы!",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1157525539-179623125/7221b2d2-2d61-4bcd-abe4-36ad70606432.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1157525539-179623125/7221b2d2-2d61-4bcd-abe4-36ad70606432.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1157525539-179623125/7221b2d2-2d61-4bcd-abe4-36ad70606432.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1157525539-179623125/e288dfe2-8c2f-429e-bad1-b174c665cff8.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1157525539-179623125/e288dfe2-8c2f-429e-bad1-b174c665cff8.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1157525539-179623125/e288dfe2-8c2f-429e-bad1-b174c665cff8.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "6774a2e89e53aa35",
    "kaspiCode": "179623125",
