@@ -1,16 +1,16 @@
 {
  "kaspiCode": "135829077",
  "kaspiModelName": "Слинг 0+ с рождения Дарк",
- "ratingCount": 128,
- "commentCount": 110,
- "pictureCount": 87,
+ "ratingCount": 129,
+ "commentCount": 111,
+ "pictureCount": 88,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 3,
-  "5": 125
+  "5": 126
  },
  "reviews": [
   {
@@ -156,6 +156,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "0c78f7545f5ce706",
+   "kaspiCode": "135829077",
+   "author": "Акжунис",
+   "date": "2026-12-08",
+   "rating": 5,
+   "text": "Заказ приехал за 2 дня, продавец заранее отправил видео, как правильно надеть и положить ребенка, все понравилось, спасибо!",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1176137877-135829077/e8165039-4023-4241-8638-0ab7183ca2f0.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1176137877-135829077/e8165039-4023-4241-8638-0ab7183ca2f0.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1176137877-135829077/e8165039-4023-4241-8638-0ab7183ca2f0.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "d8ce2c78d17ecfe0",

@@ -1,16 +1,16 @@
 {
  "kaspiCode": "104765700",
  "kaspiModelName": "Слинг 4+ Classic Черный Звезды",
- "ratingCount": 82,
- "commentCount": 60,
- "pictureCount": 17,
+ "ratingCount": 83,
+ "commentCount": 61,
+ "pictureCount": 18,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 2,
-  "5": 80
+  "5": 81
  },
  "reviews": [
   {
@@ -515,6 +515,39 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "d73cfb723f4d338e",
+   "kaspiCode": "104765700",
+   "author": "Нұрзат",
+   "date": "2026-12-08",
+   "rating": 5,
+   "text": "Ыңғайлы екен, уақытылы келді.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/e9c8e76c-fb20-46af-b0db-f727d705926d.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/e9c8e76c-fb20-46af-b0db-f727d705926d.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/e9c8e76c-fb20-46af-b0db-f727d705926d.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/512a4bf0-fe83-4bf4-ae8b-ddf037cce76e.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/512a4bf0-fe83-4bf4-ae8b-ddf037cce76e.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/512a4bf0-fe83-4bf4-ae8b-ddf037cce76e.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/a95c2128-d8ba-4e28-a17c-22f16f7e98c0.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/a95c2128-d8ba-4e28-a17c-22f16f7e98c0.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/a95c2128-d8ba-4e28-a17c-22f16f7e98c0.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/4b2e83f9-c687-4339-a663-76eaff3a841a.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/4b2e83f9-c687-4339-a663-76eaff3a841a.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178620863-104765700/4b2e83f9-c687-4339-a663-76eaff3a841a.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "3e791bdcca0c48d6",

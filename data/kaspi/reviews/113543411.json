@@ -1,16 +1,16 @@
 {
  "kaspiCode": "113543411",
  "kaspiModelName": "Tiddly 2+ Беж Звезды",
- "ratingCount": 102,
- "commentCount": 98,
- "pictureCount": 80,
+ "ratingCount": 103,
+ "commentCount": 99,
+ "pictureCount": 81,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 5,
-  "5": 97
+  "5": 98
  },
  "reviews": [
   {
@@ -83,6 +83,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "0e31ea863a7f6896",
+   "kaspiCode": "113543411",
+   "author": "Алина",
+   "date": "2026-12-08",
+   "rating": 5,
+   "text": "Качественный. Быстрая доставка. Спасибо!",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178339761-113543411/c0935f59-f103-4286-bc9c-c4faf8072798.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178339761-113543411/c0935f59-f103-4286-bc9c-c4faf8072798.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178339761-113543411/c0935f59-f103-4286-bc9c-c4faf8072798.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "08d534300cb4f731",

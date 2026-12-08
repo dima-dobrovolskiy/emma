@@ -1,16 +1,16 @@
 {
  "kaspiCode": "106132340",
  "kaspiModelName": "Слинг 4+ Classic Серебро Звезды",
- "ratingCount": 124,
- "commentCount": 106,
- "pictureCount": 68,
+ "ratingCount": 125,
+ "commentCount": 107,
+ "pictureCount": 69,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 1,
   "2": 0,
   "3": 2,
   "4": 4,
-  "5": 117
+  "5": 118
  },
  "reviews": [
   {
@@ -684,6 +684,39 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "291f24ea0db772d5",
+   "kaspiCode": "106132340",
+   "author": "Актота",
+   "date": "2026-12-08",
+   "rating": 5,
+   "text": "Хороший товар, комфортно.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/065ff022-574f-4fad-932f-9e8112af2446.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/065ff022-574f-4fad-932f-9e8112af2446.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/065ff022-574f-4fad-932f-9e8112af2446.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/9d1deeab-201a-466c-ab59-eeda2d0fedfb.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/9d1deeab-201a-466c-ab59-eeda2d0fedfb.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/9d1deeab-201a-466c-ab59-eeda2d0fedfb.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/2036ac52-3e38-4fc5-9ad2-671028c04fb6.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/2036ac52-3e38-4fc5-9ad2-671028c04fb6.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/2036ac52-3e38-4fc5-9ad2-671028c04fb6.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/527b29e6-6a58-496d-9570-80db14aa5d39.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/527b29e6-6a58-496d-9570-80db14aa5d39.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1175219178-106132340/527b29e6-6a58-496d-9570-80db14aa5d39.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "3b9590726ea181c8",
