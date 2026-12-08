@@ -6778,9 +6778,9 @@
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей",
    "images": [
     {
-     "small": "https://resources.cdn-kaspi.kz/img/m/p/pdd/p59/142478572.png?format=gallery-small",
-     "medium": "https://resources.cdn-kaspi.kz/img/m/p/pdd/p59/142478572.png?format=gallery-medium",
-     "large": "https://resources.cdn-kaspi.kz/img/m/p/pdd/p59/142478572.png?format=gallery-large"
+     "small": "https://resources.cdn-kaspi.kz/img/m/p/p56/p9e/237472936.?format=gallery-small",
+     "medium": "https://resources.cdn-kaspi.kz/img/m/p/p56/p9e/237472936.?format=gallery-medium",
+     "large": "https://resources.cdn-kaspi.kz/img/m/p/p56/p9e/237472936.?format=gallery-large"
     },
     {
      "small": "https://resources.cdn-kaspi.kz/img/m/p/pa6/p81/142481481.jpeg?format=gallery-small",
@@ -6806,6 +6806,11 @@
      "small": "https://resources.cdn-kaspi.kz/img/m/p/pb3/p35/147875564.jpeg?format=gallery-small",
      "medium": "https://resources.cdn-kaspi.kz/img/m/p/pb3/p35/147875564.jpeg?format=gallery-medium",
      "large": "https://resources.cdn-kaspi.kz/img/m/p/pb3/p35/147875564.jpeg?format=gallery-large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/m/p/pdd/p59/142478572.png?format=gallery-small",
+     "medium": "https://resources.cdn-kaspi.kz/img/m/p/pdd/p59/142478572.png?format=gallery-medium",
+     "large": "https://resources.cdn-kaspi.kz/img/m/p/pdd/p59/142478572.png?format=gallery-large"
     }
    ],
    "videoId": null,
