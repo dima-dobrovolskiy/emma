@@ -598,7 +598,7 @@
    "bonus": 389,
    "creditMonthlyPrice": "4 330 ₸",
    "creditMonths": 3,
-   "inStock": false,
+   "inStock": true,
    "rating": 5,
    "reviewsCount": 20,
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей"
