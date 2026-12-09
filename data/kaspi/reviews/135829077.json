@@ -1,16 +1,16 @@
 {
  "kaspiCode": "135829077",
  "kaspiModelName": "Слинг 0+ с рождения Дарк",
- "ratingCount": 129,
- "commentCount": 111,
- "pictureCount": 88,
+ "ratingCount": 130,
+ "commentCount": 112,
+ "pictureCount": 89,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 3,
-  "5": 126
+  "5": 127
  },
  "reviews": [
   {
@@ -156,6 +156,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "ab3e052c9fe89a32",
+   "kaspiCode": "135829077",
+   "author": "Салтанат",
+   "date": "2026-12-09",
+   "rating": 5,
+   "text": "Самая удобная штука в мире. Всем советую. Ранее приобретала 4+.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1179221276-135829077/0c7e8e5a-7a8e-4b41-a913-51ad32788d8f.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1179221276-135829077/0c7e8e5a-7a8e-4b41-a913-51ad32788d8f.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1179221276-135829077/0c7e8e5a-7a8e-4b41-a913-51ad32788d8f.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "0c78f7545f5ce706",
