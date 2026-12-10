@@ -1,18 +1,41 @@
 {
  "kaspiCode": "179229608",
  "kaspiModelName": "хлопок:сатин",
- "ratingCount": 16,
- "commentCount": 16,
- "pictureCount": 14,
+ "ratingCount": 17,
+ "commentCount": 17,
+ "pictureCount": 15,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 16
+  "5": 17
  },
  "reviews": [
+  {
+   "id": "a76fbf394cc43789",
+   "kaspiCode": "179229608",
+   "author": "Амина",
+   "date": "2026-12-10",
+   "rating": 5,
+   "text": "Классные и мало места занимают, мягкие.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178860784-179229608/b2c61282-49b1-46fd-bb1c-889262fad2ab.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178860784-179229608/b2c61282-49b1-46fd-bb1c-889262fad2ab.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178860784-179229608/b2c61282-49b1-46fd-bb1c-889262fad2ab.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178860784-179229608/ee301cb2-8881-4cae-a637-1fa8cc90386a.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178860784-179229608/ee301cb2-8881-4cae-a637-1fa8cc90386a.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178860784-179229608/ee301cb2-8881-4cae-a637-1fa8cc90386a.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "8927cf8363366818",
    "kaspiCode": "179229608",
