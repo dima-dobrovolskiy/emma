@@ -1,8 +1,8 @@
 {
  "kaspiCode": "104765700",
  "kaspiModelName": "Слинг 4+ Classic Черный Звезды",
- "ratingCount": 84,
- "commentCount": 62,
+ "ratingCount": 85,
+ "commentCount": 63,
  "pictureCount": 18,
  "ratingAvg": 5,
  "distribution": {
@@ -10,7 +10,7 @@
   "2": 0,
   "3": 1,
   "4": 2,
-  "5": 81
+  "5": 82
  },
  "reviews": [
   {
@@ -515,6 +515,18 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "7d79aa55208403f5",
+   "kaspiCode": "104765700",
+   "author": "Зумира",
+   "date": "2026-12-10",
+   "rating": 5,
+   "text": "Качество хорошее.",
+   "plus": "",
+   "minus": "",
+   "photos": [],
+   "helpfulCount": 0
   },
   {
    "id": "92258762486d93bb",
