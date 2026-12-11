@@ -1,18 +1,36 @@
 {
  "kaspiCode": "179229608",
  "kaspiModelName": "хлопок:сатин",
- "ratingCount": 17,
- "commentCount": 17,
- "pictureCount": 15,
+ "ratingCount": 18,
+ "commentCount": 18,
+ "pictureCount": 16,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 17
+  "5": 18
  },
  "reviews": [
+  {
+   "id": "8b592de4c4f230aa",
+   "kaspiCode": "179229608",
+   "author": "Дарья",
+   "date": "2026-12-11",
+   "rating": 5,
+   "text": "Подошли к нашей кроватке. Еще отпарим их и все будет ок.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178002433-179229608/72db64bc-1225-428f-8959-48ad38027a54.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178002433-179229608/72db64bc-1225-428f-8959-48ad38027a54.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178002433-179229608/72db64bc-1225-428f-8959-48ad38027a54.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "a76fbf394cc43789",
    "kaspiCode": "179229608",
