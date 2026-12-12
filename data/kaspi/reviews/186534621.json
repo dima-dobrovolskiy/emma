@@ -1,16 +1,40 @@
 {
  "kaspiCode": "186534621",
  "kaspiModelName": "BeBorn 0+ и Накидка в куртку 1+1 сэкономь у зиме",
- "ratingCount": 0,
- "commentCount": 0,
- "pictureCount": 0,
- "ratingAvg": null,
+ "ratingCount": 1,
+ "commentCount": 1,
+ "pictureCount": 1,
+ "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 0
+  "5": 1
  },
- "reviews": []
+ "reviews": [
+  {
+   "id": "ab0657f370a6e5d5",
+   "kaspiCode": "186534621",
+   "author": "Ләззат",
+   "date": "2026-12-12",
+   "rating": 5,
+   "text": "Оңай киіледі және жеңіл, матасы керемет.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1179325910-186534621/b3b07574-bf71-4964-be9e-5c80a3453ac7.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1179325910-186534621/b3b07574-bf71-4964-be9e-5c80a3453ac7.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1179325910-186534621/b3b07574-bf71-4964-be9e-5c80a3453ac7.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1179325910-186534621/ea43af36-340a-4d52-a9f9-99074c37ab1c.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1179325910-186534621/ea43af36-340a-4d52-a9f9-99074c37ab1c.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1179325910-186534621/ea43af36-340a-4d52-a9f9-99074c37ab1c.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  }
+ ]
 }
