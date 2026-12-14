@@ -12,7 +12,7 @@
    "creditMonths": 6,
    "inStock": true,
    "rating": 5,
-   "reviewsCount": 16,
+   "reviewsCount": 17,
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей"
   },
   "104765674": {
@@ -94,7 +94,7 @@
    "bonus": 839,
    "creditMonthlyPrice": "2 333 ₸",
    "creditMonths": 12,
-   "inStock": true,
+   "inStock": false,
    "rating": 4.7,
    "reviewsCount": 8,
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей"
@@ -404,7 +404,7 @@
    "creditMonths": 3,
    "inStock": true,
    "rating": 4.9,
-   "reviewsCount": 59,
+   "reviewsCount": 60,
    "kaspiCategory": "Эргорюкзаки и кенгуру для малышей"
   },
   "114174062": {
