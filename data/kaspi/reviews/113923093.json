@@ -1,16 +1,16 @@
 {
  "kaspiCode": "113923093",
  "kaspiModelName": "Слинг BeBorn 0+ для новорожденных серый",
- "ratingCount": 320,
- "commentCount": 284,
- "pictureCount": 207,
+ "ratingCount": 321,
+ "commentCount": 285,
+ "pictureCount": 208,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 13,
-  "5": 307
+  "5": 308
  },
  "reviews": [
   {
@@ -1771,6 +1771,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "4668baf93cbb8dda",
+   "kaspiCode": "113923093",
+   "author": "Мадина",
+   "date": "2026-12-15",
+   "rating": 5,
+   "text": "Малыш сразу уснул тема.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181338737-113923093/94b981c0-e023-4be2-868d-de3238af3f78.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181338737-113923093/94b981c0-e023-4be2-868d-de3238af3f78.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181338737-113923093/94b981c0-e023-4be2-868d-de3238af3f78.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "9a46d56371eb29ec",

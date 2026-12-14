@@ -1,18 +1,36 @@
 {
  "kaspiCode": "179226468",
  "kaspiModelName": "Пеленальный матрас SlingoEmma 501891707, 75x70 см, белый",
- "ratingCount": 20,
- "commentCount": 19,
- "pictureCount": 15,
+ "ratingCount": 21,
+ "commentCount": 20,
+ "pictureCount": 16,
  "ratingAvg": 4.8,
  "distribution": {
   "1": 1,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 19
+  "5": 20
  },
  "reviews": [
+  {
+   "id": "e7101c2fbbd222b9",
+   "kaspiCode": "179226468",
+   "author": "Дмитрий",
+   "date": "2026-12-14",
+   "rating": 5,
+   "text": "Хорошее качество, все как в описании.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1185903006-179226468/6f9f4f0e-a230-4db9-b304-0e83ea41d525.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185903006-179226468/6f9f4f0e-a230-4db9-b304-0e83ea41d525.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1185903006-179226468/6f9f4f0e-a230-4db9-b304-0e83ea41d525.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "516d17b34050b802",
    "kaspiCode": "179226468",

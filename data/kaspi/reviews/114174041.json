@@ -1,16 +1,16 @@
 {
  "kaspiCode": "114174041",
  "kaspiModelName": "Слинг Nesty с 3 мес,",
- "ratingCount": 72,
- "commentCount": 60,
- "pictureCount": 40,
+ "ratingCount": 73,
+ "commentCount": 61,
+ "pictureCount": 41,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 4,
-  "5": 68
+  "5": 69
  },
  "reviews": [
   {
@@ -199,6 +199,29 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "4aacada12b323614",
+   "kaspiCode": "114174041",
+   "author": "Алина",
+   "date": "2026-12-15",
+   "rating": 5,
+   "text": "Очень удобный, покупкой довольна, рекомендую.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181135117-114174041/7ca85c85-2643-41c1-b53f-4f16d206c633.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181135117-114174041/7ca85c85-2643-41c1-b53f-4f16d206c633.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181135117-114174041/7ca85c85-2643-41c1-b53f-4f16d206c633.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181135117-114174041/24d10487-77d1-451c-8f61-01d5ca1e699a.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181135117-114174041/24d10487-77d1-451c-8f61-01d5ca1e699a.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181135117-114174041/24d10487-77d1-451c-8f61-01d5ca1e699a.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "7dbefef8067dc760",
