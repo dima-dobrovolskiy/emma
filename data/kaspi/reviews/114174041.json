@@ -1,16 +1,16 @@
 {
  "kaspiCode": "114174041",
  "kaspiModelName": "Слинг Nesty с 3 мес,",
- "ratingCount": 71,
- "commentCount": 59,
- "pictureCount": 39,
+ "ratingCount": 72,
+ "commentCount": 60,
+ "pictureCount": 40,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 4,
-  "5": 67
+  "5": 68
  },
  "reviews": [
   {
@@ -199,6 +199,44 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "7dbefef8067dc760",
+   "kaspiCode": "114174041",
+   "author": "Элита",
+   "date": "2026-12-14",
+   "rating": 5,
+   "text": "Хороший, удобный, мне понравился. Долго не ношу, так что бы чуть разгрузить руки.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/f27f8543-83df-40ea-a90c-5e07b0d02ac1.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/f27f8543-83df-40ea-a90c-5e07b0d02ac1.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/f27f8543-83df-40ea-a90c-5e07b0d02ac1.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/6882b7b9-ba8d-4d34-a34c-218329f41e6a.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/6882b7b9-ba8d-4d34-a34c-218329f41e6a.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/6882b7b9-ba8d-4d34-a34c-218329f41e6a.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/a9cedea6-0ad0-4865-91af-5ab6d0c56d5d.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/a9cedea6-0ad0-4865-91af-5ab6d0c56d5d.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/a9cedea6-0ad0-4865-91af-5ab6d0c56d5d.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/5a6b5df4-b109-4b97-89c3-5497c056425e.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/5a6b5df4-b109-4b97-89c3-5497c056425e.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/5a6b5df4-b109-4b97-89c3-5497c056425e.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/6291e0d4-d155-4fb1-a84e-c19d421f7199.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/6291e0d4-d155-4fb1-a84e-c19d421f7199.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181396095-114174041/6291e0d4-d155-4fb1-a84e-c19d421f7199.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "54e9dfc2ed80fcba",

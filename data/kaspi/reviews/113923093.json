@@ -1,16 +1,16 @@
 {
  "kaspiCode": "113923093",
  "kaspiModelName": "Слинг BeBorn 0+ для новорожденных серый",
- "ratingCount": 319,
- "commentCount": 283,
- "pictureCount": 206,
+ "ratingCount": 320,
+ "commentCount": 284,
+ "pictureCount": 207,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 13,
-  "5": 306
+  "5": 307
  },
  "reviews": [
   {
@@ -1771,6 +1771,24 @@
    "minus": "",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "9a46d56371eb29ec",
+   "kaspiCode": "113923093",
+   "author": "Никита",
+   "date": "2026-12-13",
+   "rating": 5,
+   "text": "Подходит с рождения, пользуемся с удовольствием! Рекомендую!",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1178183360-113923093/61dac205-92ce-485a-bb0a-d8c6fd496a55.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1178183360-113923093/61dac205-92ce-485a-bb0a-d8c6fd496a55.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1178183360-113923093/61dac205-92ce-485a-bb0a-d8c6fd496a55.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "e207a111d3c5eb34",

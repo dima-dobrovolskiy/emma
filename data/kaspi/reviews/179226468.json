@@ -1,18 +1,41 @@
 {
  "kaspiCode": "179226468",
  "kaspiModelName": "Пеленальный матрас SlingoEmma 501891707, 75x70 см, белый",
- "ratingCount": 19,
- "commentCount": 18,
- "pictureCount": 14,
- "ratingAvg": 5,
+ "ratingCount": 20,
+ "commentCount": 19,
+ "pictureCount": 15,
+ "ratingAvg": 4.8,
  "distribution": {
-  "1": 0,
+  "1": 1,
   "2": 0,
   "3": 0,
   "4": 0,
   "5": 19
  },
  "reviews": [
+  {
+   "id": "516d17b34050b802",
+   "kaspiCode": "179226468",
+   "author": "Қанат",
+   "date": "2026-12-13",
+   "rating": 1,
+   "text": "Очень тонкий матрац. Как будто тряпочку на стол постелил и всё. На такую тряпочку ляльку надо очень медленно и аккуратно класть. Не подойдет, буду искать другой.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/617ea1fb-ef85-40a8-9a5e-81fb3486fc25.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/617ea1fb-ef85-40a8-9a5e-81fb3486fc25.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/617ea1fb-ef85-40a8-9a5e-81fb3486fc25.jpeg?format=review_large"
+    },
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/7af5d365-b8ab-4a0d-aab5-2245543a25a7.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/7af5d365-b8ab-4a0d-aab5-2245543a25a7.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/7af5d365-b8ab-4a0d-aab5-2245543a25a7.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "3857a384128dfa71",
    "kaspiCode": "179226468",

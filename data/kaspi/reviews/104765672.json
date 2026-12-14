@@ -1,16 +1,16 @@
 {
  "kaspiCode": "104765672",
  "kaspiModelName": "Слинг 4+ Classic Бисквит",
- "ratingCount": 23,
- "commentCount": 22,
- "pictureCount": 9,
+ "ratingCount": 24,
+ "commentCount": 23,
+ "pictureCount": 10,
  "ratingAvg": 5,
  "distribution": {
   "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 23
+  "5": 24
  },
  "reviews": [
   {
@@ -150,6 +150,24 @@
     }
    ],
    "helpfulCount": 1
+  },
+  {
+   "id": "eac528335f9ff35b",
+   "kaspiCode": "104765672",
+   "author": "Гүлзина",
+   "date": "2026-12-14",
+   "rating": 5,
+   "text": "Удобен и понятен в использовании слинг, маст хэв для мамочек, у которых детки 6+ кг, моя спина сказала мне спасибо.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181025430-104765672/7baee918-4ba6-4a38-b88f-5f06ac3cd75d.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181025430-104765672/7baee918-4ba6-4a38-b88f-5f06ac3cd75d.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181025430-104765672/7baee918-4ba6-4a38-b88f-5f06ac3cd75d.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "f44eaed4fcd58c04",
