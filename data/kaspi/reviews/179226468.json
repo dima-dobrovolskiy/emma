@@ -4,15 +4,33 @@
  "ratingCount": 21,
  "commentCount": 20,
  "pictureCount": 16,
- "ratingAvg": 4.8,
+ "ratingAvg": 5,
  "distribution": {
-  "1": 1,
+  "1": 0,
   "2": 0,
   "3": 0,
   "4": 0,
-  "5": 20
+  "5": 21
  },
  "reviews": [
+  {
+   "id": "516d17b34050b802",
+   "kaspiCode": "179226468",
+   "author": "Қанат",
+   "date": "2026-12-15",
+   "rating": 5,
+   "text": "Обновляю свой отзыв. Первый раз, после заказа, матрац пришел как в описании, качество швов хорошее, но он был очень тонкий, как тряпочка, и мы на пеленальный комод вначале клали одеяло и только потом этот матрац, больше как защитную тряпочку. Но, после моего отзыва, со мной очень настойчиво связались представители магазина, выслушали мои замечания и сделали все возможное, чтобы не только исправить мой заказ, но и в целом доработать продукт (как они сказали, теперь будут класть больше наполнителя во все свои матрацы). Честно говоря, я ни разу не видел такой искренней заинтересованности в качестве своего продукта у продавцов. В итоге забрали тонкий матрац, привезли нормальный плотный, мы довольны и приятно шокированы таким отношением к делу. Спасибо и процветания Вашему бизнесу.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/a6b3955a-d101-428e-9919-c2c06f7c1a51.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/a6b3955a-d101-428e-9919-c2c06f7c1a51.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/a6b3955a-d101-428e-9919-c2c06f7c1a51.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
+  },
   {
    "id": "e7101c2fbbd222b9",
    "kaspiCode": "179226468",
@@ -27,29 +45,6 @@
      "small": "https://resources.cdn-kaspi.kz/img/p/r/1185903006-179226468/6f9f4f0e-a230-4db9-b304-0e83ea41d525.jpeg?format=review_small",
      "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185903006-179226468/6f9f4f0e-a230-4db9-b304-0e83ea41d525.jpeg?format=review_medium",
      "large": "https://resources.cdn-kaspi.kz/img/p/r/1185903006-179226468/6f9f4f0e-a230-4db9-b304-0e83ea41d525.jpeg?format=review_large"
-    }
-   ],
-   "helpfulCount": 0
-  },
-  {
-   "id": "516d17b34050b802",
-   "kaspiCode": "179226468",
-   "author": "Қанат",
-   "date": "2026-12-13",
-   "rating": 1,
-   "text": "Очень тонкий матрац. Как будто тряпочку на стол постелил и всё. На такую тряпочку ляльку надо очень медленно и аккуратно класть. Не подойдет, буду искать другой.",
-   "plus": "",
-   "minus": "",
-   "photos": [
-    {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/617ea1fb-ef85-40a8-9a5e-81fb3486fc25.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/617ea1fb-ef85-40a8-9a5e-81fb3486fc25.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/617ea1fb-ef85-40a8-9a5e-81fb3486fc25.jpeg?format=review_large"
-    },
-    {
-     "small": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/7af5d365-b8ab-4a0d-aab5-2245543a25a7.jpeg?format=review_small",
-     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/7af5d365-b8ab-4a0d-aab5-2245543a25a7.jpeg?format=review_medium",
-     "large": "https://resources.cdn-kaspi.kz/img/p/r/1185780539-179226468/7af5d365-b8ab-4a0d-aab5-2245543a25a7.jpeg?format=review_large"
     }
    ],
    "helpfulCount": 0

@@ -1,16 +1,16 @@
 {
  "kaspiCode": "106916682",
  "kaspiModelName": "Слинг 4+ Classic Dark Mokko",
- "ratingCount": 472,
- "commentCount": 405,
- "pictureCount": 260,
+ "ratingCount": 473,
+ "commentCount": 406,
+ "pictureCount": 261,
  "ratingAvg": 4.9,
  "distribution": {
   "1": 2,
   "2": 0,
   "3": 2,
   "4": 12,
-  "5": 456
+  "5": 457
  },
  "reviews": [
   {
@@ -2930,6 +2930,24 @@
    "minus": "Пока привыкаем, мне не совсем удобно в области плечевых лямок, хоть и пробовала по-разному их прикрепить. И по видео от автора в точности, надеюсь приноровлюсь.",
    "photos": [],
    "helpfulCount": 1
+  },
+  {
+   "id": "8e29e01dae17ec59",
+   "kaspiCode": "106916682",
+   "author": "Махаббат",
+   "date": "2026-12-15",
+   "rating": 5,
+   "text": "Рюкзак отличный, в первый же день уснул в нем.",
+   "plus": "",
+   "minus": "",
+   "photos": [
+    {
+     "small": "https://resources.cdn-kaspi.kz/img/p/r/1181778118-106916682/09f1abca-0458-4b3f-9b82-cb930d7f0991.jpeg?format=review_small",
+     "medium": "https://resources.cdn-kaspi.kz/img/p/r/1181778118-106916682/09f1abca-0458-4b3f-9b82-cb930d7f0991.jpeg?format=review_medium",
+     "large": "https://resources.cdn-kaspi.kz/img/p/r/1181778118-106916682/09f1abca-0458-4b3f-9b82-cb930d7f0991.jpeg?format=review_large"
+    }
+   ],
+   "helpfulCount": 0
   },
   {
    "id": "afe97ec0af523868",
